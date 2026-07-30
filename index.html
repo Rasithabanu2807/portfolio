@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rasitha Banu M | Portfolio</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#020617;
+color:white;
+}
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(2,6,23,0.9);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:#38bdf8;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+transition:.3s;
+}
+
+nav a:hover{
+color:#38bdf8;
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:100px 8%;
+gap:60px;
+flex-wrap:wrap;
+}
+
+.hero-text{
+flex:1;
+min-width:300px;
+}
+
+.hero h1{
+font-size:55px;
+}
+
+.hero h1 span{
+color:#38bdf8;
+}
+
+.hero h3{
+margin:20px 0;
+font-size:25px;
+color:#60a5fa;
+}
+
+.hero p{
+line-height:1.8;
+font-size:17px;
+}
+
+.profile img{
+width:320px;
+height:320px;
+border-radius:50%;
+object-fit:cover;
+border:5px solid #2563eb;
+box-shadow:0 0 25px #2563eb;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:12px 28px;
+background:#2563eb;
+color:white;
+text-decoration:none;
+border-radius:30px;
+margin-right:10px;
+transition:.3s;
+}
+
+.btn:hover{
+background:#38bdf8;
+transform:translateY(-5px);
+}
+
+.social{
+margin-top:25px;
+}
+
+.social a{
+color:#38bdf8;
+margin-right:20px;
+text-decoration:none;
+}
+
+section{
+padding:80px 8%;
+}
+
+.title{
+text-align:center;
+font-size:40px;
+margin-bottom:40px;
+color:#38bdf8;
+}
+
+.card{
+background:rgba(255,255,255,.08);
+padding:30px;
+border-radius:20px;
+border:1px solid rgba(56,189,248,.3);
+backdrop-filter:blur(10px);
+box-shadow:0 0 20px rgba(37,99,235,.3);
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 30px #2563eb;
+}
+
+.skills{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card ul{
+margin-top:15px;
+padding-left:20px;
+}
+
+.card li{
+margin:8px 0;
+}
+
+@media(max-width:900px){
+
+.hero{
+flex-direction:column-reverse;
+text-align:center;
+}
+
+.hero h1{
+font-size:40px;
+}
+
+.profile img{
+width:240px;
+height:240px;
+}
+
+nav{
+padding:15px;
+}
+
+nav a{
+margin-left:12px;
+font-size:15px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+RB
+</div>
+
+<div>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</div>
+
+</nav>
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>
+Rasitha <span>Banu M</span>
+</h1>
+
+<h3>
+B.Tech Information Technology Student
+</h3>
+
+<p>
+Passionate Information Technology student interested in
+Web Development, Artificial Intelligence and Problem Solving.
+I enjoy building real-world projects and continuously improving my technical skills.
+</p>
+
+<a href="#projects" class="btn">View Projects</a>
+
+<a href="image/resume.pdf" download class="btn">
+Download Resume
+</a>
+
+<a href="#contact" class="btn">
+Contact Me
+</a>
+
+<div class="social">
+
+<a href="https://www.linkedin.com/in/rasitha-banu-m" target="_blank">
+LinkedIn
+</a>
+
+<a href="https://leetcode.com/u/31rOMsxH82/" target="_blank">
+LeetCode
+</a>
+
+<a href="mailto:rrasidhabanu@gmail.com">
+Email
+</a>
+
+</div>
+
+</div>
+
+<div class="profile">
+
+<img src="image/profile.jpg.jpeg" alt="Profile">
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="title">
+About Me
+</h2>
+
+<div class="card">
+
+<h2>About Rasitha</h2>
+
+<br>
+
+<p>
+I am a third-year Information Technology student with a strong passion for
+Web Development, Artificial Intelligence and Software Development.
+I enjoy learning new technologies and developing innovative projects.
+</p>
+
+<br>
+
+<h3>Career Objective</h3>
+
+<p>
+To obtain an internship where I can apply my technical knowledge,
+learn from industry experts and contribute to software development.
+</p>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<h2 class="title">
+Technical Skills
+</h2>
+
+<div class="skills">
+
+<div class="card">
+
+<h3>Programming Languages</h3>
+
+<ul>
+<li>Python</li>
+<li>Java</li>
+<li>C++</li>
+<li>JavaScript</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h3>Web Development</h3>
+
+<ul>
+<li>HTML5</li>
+<li>CSS3</li>
+<li>JavaScript</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h3>Database</h3>
+
+<ul>
+<li>MySQL</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h3>AI & Machine Learning</h3>
+
+<ul>
+<li>Pandas</li>
+<li>NumPy</li>
+<li>Scikit-Learn</li>
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2 class="title">
+Projects
+</h2>
+
+<div class="skills">
+
+<div class="card">
+
+<h2>AI Based Red Bot Human Detector</h2>
+
+<br>
+
+<p>
+An AI-based computer vision system that detects human presence
+using image processing techniques.
+</p>
+
+<br>
+
+<h3>Technologies Used</h3>
+
+<ul>
+<li>Python</li>
+<li>OpenCV</li>
+<li>HTML</li>
+<li>CSS</li>
+<li>JavaScript</li>
+</ul>
+
+<h3>Key Features</h3>
+
+<ul>
+<li>Real-time Human Detection</li>
+<li>Camera Monitoring</li>
+<li>AI Recognition</li>
+</ul>
+
+</div>
+<div class="card">
+
+<h2>Digital Wardrobe Manager</h2>
+
+<br>
+
+<p>
+A smart wardrobe management application that helps users organize clothing collections,
+manage outfits, and search wardrobe items easily.
+</p>
+
+<br>
+
+<h3>Technologies Used</h3>
+
+<ul>
+<li>Python</li>
+<li>HTML</li>
+<li>CSS</li>
+<li>JavaScript</li>
+</ul>
+
+<h3>Key Features</h3>
+
+<ul>
+<li>Clothing Categorization</li>
+<li>Outfit Management</li>
+<li>Search Functionality</li>
+<li>User-friendly Interface</li>
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- EDUCATION -->
+
+<section id="education">
+
+<h2 class="title">
+Education
+</h2>
+
+<div class="card">
+
+<h3>B.Tech Information Technology</h3>
+
+<p>
+SNS College of Engineering
+</p>
+
+<p>
+2024 - Present
+</p>
+
+<p>
+Current CGPA : 8.71
+</p>
+
+<br>
+
+<h3>Higher Secondary</h3>
+
+<p>
+New Sangeeth Matric Hr. Sec. School
+</p>
+
+<p>
+Percentage : 85%
+</p>
+
+<br>
+
+<h3>Secondary School</h3>
+
+<p>
+New Sangeeth Matric Hr. Sec. School
+</p>
+
+<p>
+Percentage : 77%
+</p>
+
+</div>
+
+</section>
+
+<!-- CERTIFICATIONS -->
+
+<section id="certifications">
+
+<h2 class="title">
+Certifications
+</h2>
+
+<div class="skills">
+
+<div class="card">
+
+<h3>IBM Artificial Intelligence</h3>
+
+<ul>
+<li>Fundamentals of AI</li>
+<li>Machine Learning Basics</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h3>NPTEL Data Structures & Algorithms</h3>
+
+<ul>
+<li>Data Structures</li>
+<li>Algorithm Design</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h3>NASSCOM Digital Edge 101</h3>
+
+<ul>
+<li>Digital Technology Fundamentals</li>
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PROFILES -->
+
+<section id="profiles">
+
+<h2 class="title">
+Profiles
+</h2>
+
+<div class="skills">
+
+<div class="card">
+
+<h3>LeetCode</h3>
+
+<br>
+
+<a class="btn"
+href="https://leetcode.com/u/31rOMsxH82/"
+target="_blank">
+Visit Profile
+</a>
+
+</div>
+
+<div class="card">
+
+<h3>LinkedIn</h3>
+
+<br>
+
+<a class="btn"
+href="https://www.linkedin.com/in/rasitha-banu-m"
+target="_blank">
+Visit Profile
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<h2 class="title">
+Contact Me
+</h2>
+
+<div class="card">
+
+<h3>Let's Connect</h3>
+
+<br>
+
+<p>
+📧 Email :
+<a href="mailto:rrasidhabanu@gmail.com">
+rrasidhabanu@gmail.com
+</a>
+</p>
+
+<br>
+
+<p>
+📞 Phone : +91 9965449866
+</p>
+
+<br>
+
+<p>
+LinkedIn :
+<a href="https://www.linkedin.com/in/rasitha-banu-m"
+target="_blank">
+linkedin.com/in/rasitha-banu-m
+</a>
+</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>
+© 2026 Rasitha Banu M | Information Technology Student
+</h3>
+
+</footer>
+
+<style>
+
+footer{
+text-align:center;
+padding:30px;
+background:#020617;
+color:#38bdf8;
+}
+
+</style>
+
+</body>
+</html>
